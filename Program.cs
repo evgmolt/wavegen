@@ -1,8 +1,8 @@
 ﻿using WaveGen;
 
 int durationSeconds = 5;
-string fileName = "GENERATE.TXT";
-
+string fileName = "GENERATED.TXT";
+Console.WriteLine("Использование: WaveGen [длительность_в_секундах] [имя_файла]");
 if (args.Length > 0)
 {
     if (int.TryParse(args[0], out int parsedDuration) && parsedDuration > 0)
@@ -11,7 +11,7 @@ if (args.Length > 0)
     }
     else
     {
-        Console.WriteLine("Использование: WaveGen [длительность_в_секундах] [имя_файла]");
+        Console.WriteLine("Неверный параметр. Использование: WaveGen [длительность_в_секундах] [имя_файла]");
         return;
     }
 }
